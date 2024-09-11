@@ -9,23 +9,47 @@ Donde n es el tamaño del arreglo de vectores. La idea de este algoritmo es senc
 
 # Código en C++ del Algoritmo
 
-```void insertionSort(vector<int> arr, int n){
-    for(int i = 1; i < n; i++){
+```
+// C++ program for implementation of Insertion Sort
+#include <iostream>
+using namespace std;
+
+/* Function to sort array using insertion sort */
+void insertionSort(int arr[], int n)
+{
+    for (int i = 1; i < n; ++i) {
         int key = arr[i];
         int j = i - 1;
 
-        while (j >= 0 && arr[j] > key){
-            arr[j+1] = arr[j];
+        /* Move elements of arr[0..i-1], that are
+           greater than key, to one position ahead
+           of their current position */
+        while (j >= 0 && arr[j] > key) {
+            arr[j + 1] = arr[j];
             j = j - 1;
         }
-        arr[j+1] = key;
+        arr[j + 1] = key;
     }
 }
 
-//Opcional Por si se quiere agregar un cout
-void printArreglo(int arr[], int n){
-    for(int i = 0; i < n; i++){
+/* A utility function to print array of size n */
+void printArray(int arr[], int n)
+{
+    for (int i = 0; i < n; ++i)
         cout << arr[i] << " ";
-    }
     cout << endl;
 }
+
+// Driver method
+int main()
+{
+    int arr[] = { 12, 11, 13, 5, 6 };
+    int n = sizeof(arr) / sizeof(arr[0]);
+
+    insertionSort(arr, n);
+    printArray(arr, n);
+
+    return 0;
+}
+
+/* This code is contributed by Hritik Shah. */
