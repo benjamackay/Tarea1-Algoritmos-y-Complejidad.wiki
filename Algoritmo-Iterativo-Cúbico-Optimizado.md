@@ -1,5 +1,3 @@
-# Explicación del Algoritmo
-
 # Código Implementado en C++
 
 ```
