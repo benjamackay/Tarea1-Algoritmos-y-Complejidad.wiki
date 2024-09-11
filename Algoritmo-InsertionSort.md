@@ -1,12 +1,3 @@
-# Explicación Algoritmo
-
-La siguiente función toma como parametros lo siguiente:
-
-* Vector de enteros
-* Un entero "n"
-
-Donde n es el tamaño del arreglo de vectores. La idea de este algoritmo es sencilla, Partimos guardando en una variable llave el segundo elemento de nuestro arreglo y, además, guardamos el primer elemento en una variable j. Si j, que es nuestro primer elemento, es mayor que 0 y además es mayor que el segundo elemento
-
 # Código en C++ del Algoritmo
 
 ```
